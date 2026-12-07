@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html" aria-current="page" class="is-active">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,12 +76,14 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
     <main id="content" tabindex="-1"><article><h1 id="release-preflight-and-export">Release Preflight and export</h1>
@@ -88,15 +91,15 @@
 <p>Confirm:</p>
 <ul>
 <li>the project has been saved and reopened;</li>
-<li>exactly one hero is intended for the package;</li>
-<li>all four required PNG assets are present;</li>
+<li>one or more non-archived heroes are selected for the package;</li>
+<li>all four required PNG assets are present for every selected hero;</li>
 <li>skill IDs and prerequisites are stable;</li>
 <li>required localization is complete;</li>
-<li>dependency declarations are accurate; and</li>
-<li>release notes describe the package.</li>
+<li>dependency declarations are accurate.</li>
 </ul>
+<p>Release notes are recommended for publishing, not required for validated export. Use <strong>Generate release notes…</strong> to draft notes from the selected heroes, real skill assignments, authored effects, localization and declared dependencies. Review or edit the draft and choose <strong>Apply generated notes</strong> to replace the existing notes as an undoable edit. Cancel preserves existing notes. A current previous-export comparison can contribute file-change counts; the generator does not invent gameplay changes.</p>
 <h2 id="preflight-findings">Preflight findings</h2>
-<p>Blocking findings prevent validated export. Warnings require review but may not block packaging. Use finding codes and navigation actions to locate the affected workspace.</p>
+<p>The checklist separates Required corrections, Recommended improvements and Passed checks. Blocking findings prevent validated export. Warnings do not by themselves block packaging. The percentage is advisory and never overrides blocking findings. Use finding codes and navigation actions to locate the affected workspace.</p>
 <h2 id="validated-zip">Validated ZIP</h2>
 <p>The validated ZIP includes:</p>
 <ul>
@@ -110,13 +113,13 @@
 <h2 id="clean-mod-folder">Clean mod folder</h2>
 <p>Clean-folder export is intended for local game testing. Desktop output is written to a staging directory and replaces the destination only after staging succeeds.</p>
 <h2 id="previous-export-comparison">Previous-export comparison</h2>
-<p>Load a previous ZIP to identify added, modified, and removed files before publishing an update.</p>
-<h2 id="one-hero-beta-policy">One-hero beta policy</h2>
-<p>The first public beta exports one hero per mod package. Multi-hero project authoring is retained for future package-generation work, but preflight blocks a multi-hero validated export with <code>MULTI_HERO_EXPORT_UNSUPPORTED</code>.</p>
+<p>Select a previous exported <code>.zip</code> (not a <code>.hsproj</code> project file) to identify added, modified, and removed files before publishing an update.</p>
+<h2 id="multi-hero-packages">Multi-hero packages</h2>
+<p>Choose included heroes, a stable module identifier, and the package preview icon in Release Preflight. One package contains a single set of combined ES2 files and separate assets. Shared custom definitions are emitted once. Conflicts and unresolved references block export. The embedded snapshot contains only included heroes; keep the original full project as a backup. See <code>Multi-Hero-Projects-and-Export.md</code>.</p>
 <h2 id="steam-workshop">Steam Workshop</h2>
 <p>Hero Studio prepares Workshop-ready package content, metadata, and release notes. Direct Workshop upload is not part of the first public beta. Publish through the appropriate game/Steam workflow after testing the generated mod locally.</p>
 <h2 id="schema-8-hero-skill-release-readiness">Schema-8 hero skill release readiness</h2>
-<p>Current Hero Studio releases require exactly two Innate Skill assignments and the three canonical Generic, Class, and Racial trees. Release Preflight blocks unresolved migrated legacy tree/direct data rather than guessing or silently discarding it. Generated HeroDefinitions and HeroSkillTreeDefinitions use the canonical schema-8 structures.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Current Hero Studio releases require exactly two Innate Skill assignments and the three canonical Generic, Class, and Racial trees. Release Preflight blocks unresolved migrated legacy tree/direct data rather than guessing or silently discarding it. Generated HeroDefinitions and HeroSkillTreeDefinitions use the canonical schema-8 structures.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

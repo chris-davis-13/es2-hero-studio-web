@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>Multi-Hero Projects and Export — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html" aria-current="page" class="is-active">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="multi-hero-projects-and-export">Multi-Hero Projects and Export</h1>
+<h2 id="build-the-roster">Build the roster</h2>
+<p>Create or duplicate heroes in Hero Library. Each hero has independent Generic, Class, and Racial trees and exactly two non-levelable Innate assignments. Duplicating a hero creates new editor node and edge identities while retaining shared skill definitions. Editing a shared skill affects each assignment of that definition. Duplicate a skill definition under a new unique skill ID when different effects or descriptions are needed.</p>
+<h2 id="choose-the-package">Choose the package</h2>
+<p>Open Release Preflight. Select one or more non-archived heroes. By default, all non-archived heroes are included; an explicit selection is saved with the project. Choose the hero whose Mod Icon becomes the package preview. Set a stable package module name; keep it unchanged when updating the same mod. A multi-hero project defaults to a package identity derived from its mod ID. A legacy single-hero project retains its original runtime name.</p>
+<p>The export uses a non-destructive projection of the selected roster. The original project remains unchanged. Excluded heroes, unused definitions and their hero-specific localization are omitted from subset exports. Dependency declarations are retained conservatively.</p>
+<h2 id="validate-and-export">Validate and export</h2>
+<p>Supply four required PNG assets for each included hero, complete their Hero Data, reconcile legacy data, and resolve all blocking findings. Existing ES2 skills are referenced, not redefined. For direct skill IDs with no shared definition or verified native reference, index the installed game catalog or choose a verified skill. Conflicting shared definitions, ambiguous or duplicate IDs, invalid locale names, missing assets and unresolved references block packaging. Unknown preserved XML cannot be safely assigned to selected heroes, so multi-hero and subset packages containing it are blocked for review; never delete preserved XML merely to force a release.</p>
+<p>Both validated ZIP and clean-folder export use the same selected package. The package contains one runtime module, a combined definition set, separate hero portraits, a single package preview icon, and additional per-hero icons used for lossless snapshot restoration. The manifest identifies the included roster and package identity. Previous-export comparison compares this package rather than an unrelated hero.</p>
+<h2 id="reimport-and-update">Reimport and update</h2>
+<p>A Hero Studio-generated ZIP includes a selected-roster project snapshot. Import Review restores the included heroes, shared definitions, individual tree edges and artwork. Keep the original <code>.hsproj</code> as the authoritative full project: importing a subset package does not recreate excluded heroes. A mismatched multi-hero snapshot or missing artwork is blocked rather than silently restored with incorrect data.</p>
+<p>XML-only reconstruction can recover multiple hero definitions and recognized tree roles from one combined XML root. It is not lossless; check the review and reconcile unknown data. Independent mod roots with colliding shared files must be imported separately. Local catalog availability does not prove in-game compatibility.</p>
+<h2 id="release-acceptance">Release acceptance</h2>
+<p>Run the full automated beta suite, build and release verifiers. In desktop and browser editions, export one hero, a subset and the full roster; reopen the ZIPs and check both portraits and canonical skill trees. Load a two-hero package in Endless Space 2 and confirm both heroes appear with expected artwork, localized labels, skills and effects. Do not publish until the appropriate runtime checks pass.</p>
+<h2 id="interface-acceptance">Interface acceptance</h2>
+<p>The Multi-hero packaging section appears beneath the five summary counters in Release Preflight. The workspace scrolls rather than shrinking this section. Select the roster and package preview icon even when the project contains only one hero. Each hero can use independent source images for each of its four generated artwork outputs.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>

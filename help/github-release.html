@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,20 +76,22 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html" aria-current="page" class="is-active">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html" aria-current="page" class="is-active">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
-    <main id="content" tabindex="-1"><article><h1 id="publish-es2-hero-studio-0-4-1-beta-6-through-github">Publish ES2 Hero Studio 0.4.1-beta.6 through GitHub</h1>
+    <main id="content" tabindex="-1"><article><h1 id="publish-es2-hero-studio-0-4-2-beta-1-through-github">Publish ES2 Hero Studio 0.4.2-beta.1 through GitHub</h1>
 <p>This procedure publishes the completed <strong>4.1 Complete Hero Skill System</strong> public beta.</p>
 <p>The desktop/source repository remains private. The browser application is published separately through public <code>chris-davis-13/es2-hero-studio-web</code>.</p>
 <p>Do not publish until the release candidate has passed the complete regression suite, production build, Apple Silicon package verification, installed-app checks, browser release verification, and manual schema-8 checks.</p>
 <h2 id="1-prepare-and-validate-the-release-candidate">1. Prepare and validate the release candidate</h2>
-<p>Confirm <code>0.4.1-beta.6</code>, milestone <code>4.1F</code>, schema 8, and no unrelated local changes.</p>
+<p>Confirm <code>0.4.2-beta.1</code>, milestone <code>4.2</code>, schema 8, and no unrelated local changes.</p>
 <p>Run:</p>
 <pre><code class="language-bash">npm run test:beta
 npm run build</code></pre>
@@ -100,7 +103,7 @@ npm run build</code></pre>
 <pre><code class="language-bash">npm run release:web-beta
 npm run preview:web-beta</code></pre>
 <p>The deployable static site is:</p>
-<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.1-beta.6/Site/</code></pre>
+<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.2-beta.1/Site/</code></pre>
 <h2 id="4-preserve-the-private-source-repository">4. Preserve the private source repository</h2>
 <p>Keep private <code>es2-hero-studio</code> private. Do not enable GitHub Pages in it.</p>
 <p>The final source release tag must point to the exact tested <code>main</code> content.</p>
@@ -109,17 +112,17 @@ npm run preview:web-beta</code></pre>
 <p>Copy the <strong>contents</strong> of the verified beta.6 <code>Site/</code> directory into the root of:</p>
 <pre><code class="language-text">chris-davis-13/es2-hero-studio-web</code></pre>
 <p>Review the public-repository diff, then commit with:</p>
-<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.1-beta.6</code></pre>
+<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.2-beta.1</code></pre>
 <p>Push the public repository and verify the hosted browser application before creating the final source release tag.</p>
 <h2 id="6-create-the-private-source-provenance-tag">6. Create the private source provenance tag</h2>
-<p>Create private tag <code>v0.4.1-beta.6</code> in <code>es2-hero-studio</code> against the exact final tested <code>main</code> commit.</p>
+<p>Create private tag <code>v0.4.2-beta.1</code> in <code>es2-hero-studio</code> against the exact final tested <code>main</code> commit.</p>
 <p>This private tag records source provenance only. Do <strong>not</strong> use a Release in the private repository as the public download page, because beta testers without repository access cannot download private-repository release assets.</p>
 <h2 id="7-publish-the-public-github-pre-release-from-the-distribution-repository">7. Publish the public GitHub pre-release from the distribution repository</h2>
 <ol>
 <li>Open public <code>chris-davis-13/es2-hero-studio-web</code>.</li>
 <li>Choose <strong>Releases</strong> → <strong>Draft a new release</strong>.</li>
-<li>Create public tag <code>v0.4.1-beta.6</code> against the exact public web commit that passed hosted beta.6 acceptance.</li>
-<li>Title: <code>ES2 Hero Studio 0.4.1-beta.6</code>.</li>
+<li>Create public tag <code>v0.4.2-beta.1</code> against the exact public web commit that passed hosted beta.1 acceptance.</li>
+<li>Title: <code>ES2 Hero Studio 0.4.2-beta.1</code>.</li>
 <li>Mark as a <strong>pre-release</strong>.</li>
 <li>Use the release notes from private source file <code>docs/Public-Beta-Release-Notes.md</code>.</li>
 <li>Attach the verified Apple Silicon DMG and ZIP, desktop checksum/verification files, the browser beta ZIP and appropriate browser manifest/checksum files, and the bundled example <code>.hsproj</code> as appropriate.</li>
@@ -129,7 +132,7 @@ npm run preview:web-beta</code></pre>
 <p>The private and public repositories may use the same version tag name because they are separate repositories. The private tag identifies the tested source commit; the public tag identifies the tested distribution commit.</p>
 <p>Publishing the browser site and desktop downloads does not require making the source repository public.</p>
 <h2 id="8-preserve-the-release-state">8. Preserve the release state</h2>
-<p>Published beta artifacts are immutable. Do not replace a published DMG, ZIP, checksum file, public web commit, private source tag, or public distribution tag with corrected content; use a new version/tag for post-publication corrections.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Published beta artifacts are immutable. Do not replace a published DMG, ZIP, checksum file, public web commit, private source tag, or public distribution tag with corrected content; use a new version/tag for post-publication corrections.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

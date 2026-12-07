@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,27 +76,30 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html" aria-current="page" class="is-active">Deploy with GitHub Pages</a>
     </section></nav>
-    <main id="content" tabindex="-1"><article><h1 id="deploy-the-es2-hero-studio-0-4-1-beta-6-web-beta-with-github-pages">Deploy the ES2 Hero Studio 0.4.1-beta.6 web beta with GitHub Pages</h1>
+    <main id="content" tabindex="-1"><article><h1 id="deploy-the-es2-hero-studio-0-4-2-beta-2-web-beta-with-github-pages">Deploy the ES2 Hero Studio 0.4.2-beta.2 web beta with GitHub Pages</h1>
 <p>ES2 Hero Studio deliberately uses <strong>two repositories</strong> for the public beta:</p>
 <ul>
 <li><code>es2-hero-studio</code> — private source/development repository for the desktop application and browser source.</li>
 <li><code>es2-hero-studio-web</code> — public static-site repository containing only the generated browser release.</li>
 </ul>
 <p>Keep <code>es2-hero-studio</code> private. Do not enable GitHub Pages in the private source repository.</p>
+<p><strong>Release hold:</strong> 0.4.2-beta.2 is a private development candidate. The following publication procedure is for use only after all release gates pass and the hold is explicitly lifted. Do not publish now.</p>
 <h2 id="before-publishing">Before publishing</h2>
 <p>Publish only from final tested release content. In private <code>es2-hero-studio</code>, confirm:</p>
 <pre><code class="language-text">Current Branch: main
 No unrelated local changes
-Version: 0.4.1-beta.6
-Milestone: 4.1F</code></pre>
+Version: 0.4.2-beta.2
+Milestone: 4.2G-H</code></pre>
 <p>The release should already have passed:</p>
 <pre><code class="language-bash">npm run test:beta
 npm run build
@@ -105,9 +109,9 @@ npm run preview:web-beta</code></pre>
 <p>From private <code>es2-hero-studio</code>:</p>
 <pre><code class="language-bash">npm run release:web-beta</code></pre>
 <p>The assembled release is:</p>
-<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.1-beta.6/</code></pre>
+<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.2-beta.2/</code></pre>
 <p>The <strong>deployable website</strong> is the contents of:</p>
-<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.1-beta.6/Site/</code></pre>
+<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.2-beta.2/Site/</code></pre>
 <p>The outer bundle also contains documentation, checksums, and release metadata. Do not copy the outer bundle itself into the public web repository.</p>
 <h2 id="publish-to-the-separate-public-repository">Publish to the separate public repository</h2>
 <p>Use:</p>
@@ -123,7 +127,7 @@ npm run preview:web-beta</code></pre>
 <li>Review the changes in GitHub Desktop.</li>
 <li>Commit with:</li>
 </ol>
-<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.1-beta.6</code></pre>
+<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.2-beta.2</code></pre>
 <ol>
 <li>Push <code>main</code>.</li>
 </ol>
@@ -132,7 +136,7 @@ npm run preview:web-beta</code></pre>
 <p>After deployment:</p>
 <ol>
 <li>Confirm official icon and <strong>PUBLIC WEB BETA</strong> identity.</li>
-<li>Confirm version <code>0.4.1-beta.6</code>.</li>
+<li>Confirm version <code>0.4.2-beta.2</code>.</li>
 <li>Create a fresh hero project.</li>
 <li>Assign two Innate Skills.</li>
 <li>Exercise Generic, Class, and Racial tree tabs.</li>
@@ -149,7 +153,7 @@ npm run preview:web-beta</code></pre>
 <h2 id="rolling-back">Rolling back</h2>
 <p>Restore the last known-good commit in <code>es2-hero-studio-web</code> and verify the hosted application.</p>
 <h2 id="privacy-boundary">Privacy boundary</h2>
-<p>Never publish private source files, local <code>.hsproj</code> projects, installed Endless Space 2 XML, signing material, credentials, development-only files, or private repository history to <code>es2-hero-studio-web</code>.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Never publish private source files, local <code>.hsproj</code> projects, installed Endless Space 2 XML, signing material, credentials, development-only files, or private repository history to <code>es2-hero-studio-web</code>.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

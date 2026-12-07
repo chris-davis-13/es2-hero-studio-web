@@ -1,7 +1,7 @@
 {
   "format": "es2-hero-studio-help-site",
   "version": 1,
-  "applicationVersion": "0.4.1-beta.6",
+  "applicationVersion": "0.4.2-beta.2",
   "documents": [
     {
       "slug": "index",
@@ -277,6 +277,24 @@
       "slug": "schema8-release-readiness",
       "title": "Schema-8 Release Readiness",
       "source": "docs/Schema-8-Release-Readiness.md",
+      "group": "Release"
+    },
+    {
+      "slug": "multi-hero-projects-export",
+      "title": "Multi-Hero Projects and Export",
+      "source": "docs/Multi-Hero-Projects-and-Export.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "native-runtime-4-2gh",
+      "title": "4.2G-H Native Runtime Candidate",
+      "source": "docs/4.2GH-Native-Runtime-Candidate.md",
+      "group": "Maintainer"
+    },
+    {
+      "slug": "release-notes-4-2",
+      "title": "4.2 Release Notes",
+      "source": "docs/4.2-Release-Notes.md",
       "group": "Release"
     },
     {

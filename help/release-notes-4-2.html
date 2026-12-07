@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>4.2 Release Notes — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html" aria-current="page" class="is-active">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="milestone-4-2-multi-hero-projects-export">Milestone 4.2 — Multi-Hero Projects &amp; Export</h1>
+<p>Version: <code>0.4.2-beta.1</code> Project schema: <code>8</code></p>
+<p>4.2 consolidates all six development areas into one release candidate:</p>
+<ul>
+<li>4.2A: explicit selected-roster projection, stable package module name and package icon.</li>
+<li>4.2B: unique shared skill definitions, native/custom separation, case-insensitive collision checks, globally unique canonical editor node IDs and prerequisite ownership.</li>
+<li>4.2C: one runtime module, combined HeroDefinitions, three canonical trees per included hero, shared skill/descriptor/GUI definitions, multi-locale XML, distinct portraits and per-hero artwork.</li>
+<li>4.2D: selected-roster Release Preflight, validation, file manifests, ZIP and clean-folder package preparation.</li>
+<li>4.2E: Hero Library canonical counts and safe graph duplication, roster selection and icon controls in Release Preflight.</li>
+<li>4.2F: snapshot round trips, combined XML import, historical regression continuity, documentation and release gates.</li>
+</ul>
+<p>No schema migration or new runtime dependencies are required. The application remains local-first. The public distribution process remains separate from the private source repository.</p>
+<p>Before publishing, run the entire beta test chain, production build, desktop/browser release verification, and actual two-hero in-game acceptance. A source build is not a certification of ES2 runtime compatibility.</p>
+<h2 id="functional-acceptance-corrections-same-beta-version">Functional acceptance corrections (same beta version)</h2>
+<p>The shared header derives its version from the package at build time. Content workspaces scroll vertically with non-collapsing panels and responsive columns; interactive editors retain dedicated viewports. Release Preflight displays the roster immediately below its summary. Authoring text fields use local drafts with a 350 ms idle commit and flush at save, navigation, export, and other project boundaries. Asset Studio supports independent source overrides for all four artwork outputs, optional shared art, reuse, and per-output stale tracking. Schema 8 is extended additively; old shared-source projects continue to open. Run <code>npm run test:4.2:corrective</code>, <code>npm run test:beta</code>, <code>npm run build</code> and <code>npm run test:4.2:ui</code> before committing. The isolated renderer test does not replace actual macOS or ES2 acceptance.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>

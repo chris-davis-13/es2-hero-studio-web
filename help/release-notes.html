@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,19 +76,30 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
-    <main id="content" tabindex="-1"><article><h1 id="es2-hero-studio-0-4-1-beta-6">ES2 Hero Studio 0.4.1-beta.6</h1>
+    <main id="content" tabindex="-1"><article><h1 id="es2-hero-studio-0-4-2-beta-2">ES2 Hero Studio 0.4.2-beta.2</h1>
 <h2 id="public-desktop-and-browser-beta">Public desktop and browser beta</h2>
 <p>ES2 Hero Studio is a dedicated local-first authoring environment for creating and maintaining Endless Space 2 hero mods.</p>
-<p>Version <code>0.4.1-beta.6</code> completes the <strong>4.1 Complete Hero Skill System</strong> and advances Hero Studio releases to <strong>project schema 8</strong>. Heroes now have first-class Generic, Class, and Racial skill trees plus exactly two canonical Innate Skill assignments, with local ES2 catalog integration and schema-8 release validation.</p>
-<p>The beta is available as an unsigned Apple Silicon macOS application and as a browser edition designed for static HTTPS hosting, offline-capable use, and local project processing.</p>
+<p>The prior internal 4.2 work introduced <strong>4.2 Multi-Hero Projects &amp; Export</strong>, building on the 4.1 Complete Hero Skill System and retaining <strong>project schema 8</strong>. Heroes now have first-class Generic, Class, and Racial skill trees plus exactly two canonical Innate Skill assignments, with local ES2 catalog integration and schema-8 release validation.</p>
+<p>This development candidate is not approved for distribution. The previously released beta remains unchanged.</p>
+<p><strong>Release hold:</strong> version <code>0.4.2-beta.2</code>, Milestone: <code>4.2G-H</code>. Tauri compilation, migration, security audits and production acceptance remain outstanding. No public publication is authorized.</p>
+<h2 id="4-2-highlights">4.2 highlights</h2>
+<ul>
+<li>Select a single hero, a group, or all non-archived heroes for one package.</li>
+<li>Stable package module identifier, selectable package icon, and separate hero portraits.</li>
+<li>Shared custom definitions emitted once; existing ES2 skills remain references.</li>
+<li>Collision-aware preflight, selected-roster snapshots, manifests, ZIP and clean-folder export.</li>
+<li>Combined XML reimport and independent canonical tree editing.</li>
+</ul>
 <h2 id="4-1-complete-hero-skill-system">4.1 Complete Hero Skill System</h2>
 <p>The 4.1 sequence adds:</p>
 <ul>
@@ -131,8 +143,8 @@
 </ul>
 <h2 id="release-identity">Release identity</h2>
 <ul>
-<li>Version: <code>0.4.1-beta.6</code></li>
-<li>Milestone: <code>4.1F</code></li>
+<li>Version: <code>0.4.2-beta.2</code></li>
+<li>Milestone: <code>4.2G-H</code></li>
 <li>Project schema: <code>8</code></li>
 <li>Application identifier: <code>com.chrisdavis.es2herostudio</code></li>
 <li>Desktop package: unsigned Apple Silicon DMG and ZIP</li>
@@ -141,7 +153,7 @@
 <p>Schema-7 Hero Studio projects remain supported through explicit migration into schema 8. Migrated legacy tree/direct data is preserved for review and must be deliberately reconciled before schema-8 release export.</p>
 <h2 id="important-limitations">Important limitations</h2>
 <ul>
-<li>one hero per exported mod package;</li>
+<li>multi-hero packages with preserved unsupported XML are blocked pending explicit review;</li>
 <li>unsigned macOS beta;</li>
 <li>no direct Steam Workshop upload;</li>
 <li>no native Windows package at this time;</li>
@@ -152,7 +164,7 @@
 <p>Read <code>Known-Limitations.md</code> before distributing projects or release packages.</p>
 <h2 id="privacy-and-local-processing">Privacy and local processing</h2>
 <p>Hero project content remains local to the desktop application or browser. The local ES2 catalogs are read-only. Hero Studio does not upload installed ES2 XML or modify installed game files.</p>
-<p>Optional image-detection resources are documented separately in <code>Privacy-and-Local-Processing.md</code>.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Optional image-detection resources are documented separately in <code>Privacy-and-Local-Processing.md</code>.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

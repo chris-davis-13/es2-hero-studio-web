@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,17 +76,19 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
-    <main id="content" tabindex="-1"><article><h1 id="known-limitations-0-4-1-beta-6-public-beta">Known limitations — 0.4.1-beta.6 public beta</h1>
-<h2 id="one-hero-per-exported-mod-package">One hero per exported mod package</h2>
-<p>Projects can contain multiple heroes, but validated release export supports one hero per package. Safe multi-hero package generation remains a future milestone.</p>
+    <main id="content" tabindex="-1"><article><h1 id="known-limitations-0-4-2-beta-1-public-beta">Known limitations — 0.4.2-beta.1 public beta</h1>
+<h2 id="multi-hero-package-safety">Multi-hero package safety</h2>
+<p>Select one or more non-archived heroes in Release Preflight. Multi-hero exports block identifier collisions, conflicting definitions, unresolved direct skill references, missing assets, and preserved unsupported XML. Subset exports also block preserved XML whose ownership is unknown. Reimport of Hero Studio ZIPs uses the embedded snapshot. XML-only reconstruction cannot recover all editor metadata. Test the resulting package in the game.</p>
 <h2 id="schema-7-migration-requires-review">Schema-7 migration requires review</h2>
 <p>Hero Studio project schema 8 is authoritative for current releases. Older schema-7 projects are migrated without guessing the role of a previously authored single tree or silently deleting extra direct-skill IDs.</p>
 <p>If migrated legacy tree/direct data remains unresolved, Release Preflight blocks schema-8 export until the user explicitly reconciles it.</p>
@@ -116,7 +119,7 @@
 <h2 id="es2-skill-catalog-and-gameplay-catalogs">ES2 Skill Catalog and gameplay catalogs</h2>
 <p>The catalogs reflect the local ES2 data the user indexes. Refresh/re-import after game updates, DLC/content changes, or moving the installation.</p>
 <p>Desktop acquisition reads installed ES2 data locally and read-only. Browser acquisition uses user-selected local folders/XML files because browser security prevents silent installed-game scanning.</p>
-<p>Existing ES2 skills remain reference-only. Catalog presence is not a guarantee that every skill/hero combination is appropriate; authoritative relationships, eligibility guidance, and Release Preflight should be reviewed.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Existing ES2 skills remain reference-only. Catalog presence is not a guarantee that every skill/hero combination is appropriate; authoritative relationships, eligibility guidance, and Release Preflight should be reviewed.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

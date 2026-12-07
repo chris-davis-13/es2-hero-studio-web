@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,15 +76,18 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
     <main id="content" tabindex="-1"><article><h1 id="getting-started">Getting started</h1>
+<p><strong>Load Demo (Aster Vale)</strong> opens an editable Schema 8 example, including two Innate skills, three skill trees, guided effects, and four original PNG outputs. Save As keeps your copy separate. After the web app has cached its release assets, the demo also works offline. The example is for learning; review its identity and effect references against your installed ES2 data before use in-game.</p>
 <p>This walkthrough creates a single-hero mod package using the guided Basic-mode workflow.</p>
 <h2 id="start-with-the-guided-create-hero-wizard">Start with the guided Create Hero wizard</h2>
 <p>Choose <strong>Create Hero</strong> to work through identity, gameplay role, Starting Skills planning, Skill Tree structure, artwork, and review. The wizard applies editable recommendations only. After creation, Project Home shows <strong>Hero Readiness</strong> and opens the most useful unfinished area.</p>
@@ -131,11 +135,11 @@
 <p>Resolve blocking findings in Project Health and the Problems panel. Warnings may be acceptable, but each should be understood before release.</p>
 <h2 id="10-run-release-preflight">10. Run Release Preflight</h2>
 <p>Open <strong>Export &amp; Release Preflight</strong>. Confirm metadata, images, localization, dependency declarations, XML validity, and release notes.</p>
-<p>The first public beta exports one hero per mod package. A project can contain multiple heroes for authoring, but validated package export is blocked until only one exportable hero remains.</p>
+<p>To package several heroes, create or duplicate them in Hero Library, then choose the included heroes and package icon in Release Preflight. All included heroes must satisfy schema-8 and asset checks.</p>
 <h2 id="11-export">11. Export</h2>
 <p>Create a validated ZIP for distribution or a clean mod folder for local testing. Keep the <code>.hsproj</code> file as the editable source and the ZIP as the release artifact.</p>
 <h3 id="choose-existing-es2-skills-without-memorizing-ids">Choose existing ES2 skills without memorizing IDs</h3>
-<p>In <strong>Skill Library</strong>, choose <strong>Browse Existing ES2 Skills…</strong>. The desktop app can index your installed game data read-only; the browser edition lets you select the ES2 Public folder or XML files. Search by name, class, faction, or internal ID, check one or more skills, and choose <strong>Add Selected Skills</strong>. Use <strong>Create custom skill</strong> when you want Hero Studio to generate a new skill definition and effects. See <a href="es2-skill-catalog.html">ES2 Skill Catalog</a>.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>In <strong>Skill Library</strong>, choose <strong>Browse Existing ES2 Skills…</strong>. The desktop app can index your installed game data read-only; the browser edition lets you select the ES2 Public folder or XML files. Search by name, class, faction, or internal ID, check one or more skills, and choose <strong>Add Selected Skills</strong>. Use <strong>Create custom skill</strong> when you want Hero Studio to generate a new skill definition and effects. See <a href="es2-skill-catalog.html">ES2 Skill Catalog</a>.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

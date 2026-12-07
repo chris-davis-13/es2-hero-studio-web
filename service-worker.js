@@ -1,27 +1,26 @@
-/* ES2 Hero Studio Web Beta 0.4.1-beta.6 */
-const CACHE_NAME = "es2-hero-studio-web-0.4.1-beta.6-4ca6234cde9389b6";
+/* ES2 Hero Studio Web Beta 0.4.2-beta.2 */
+const CACHE_NAME = "es2-hero-studio-web-0.4.2-beta.2-efb3f695571907fe";
 const PRECACHE_URLS = [
   "./",
-  "./.DS_Store",
   "./apple-touch-icon.png",
-  "./assets/AssetStudio-B82Put8K.js",
-  "./assets/AssetStudio-CSdjPDlT.css",
-  "./assets/SkillTreeEditor-BbA7e7Ue.css",
-  "./assets/SkillTreeEditor-CMMdiDiQ.js",
-  "./assets/XMLPreview-BTcMGkm1.js",
-  "./assets/XMLPreview-CK7IxAho.css",
-  "./assets/archive-tools-DbCH7d_d.js",
+  "./assets/AssetStudio-C6304kZ9.css",
+  "./assets/AssetStudio-CmcIYJeE.js",
+  "./assets/ES2-Hero-Studio-Public-Beta-Example-DJZ6pnHf.hsproj",
+  "./assets/SkillTreeEditor-1UJr3JV3.css",
+  "./assets/SkillTreeEditor-pg-wz-67.js",
+  "./assets/XMLPreview-nM0O2Bz6.js",
+  "./assets/XMLPreview-pm09Z4lY.css",
+  "./assets/archive-tools-DLKSJRCq.js",
   "./assets/codicon-DCmgc-ay.ttf",
-  "./assets/index-C4U8LN4Q.css",
-  "./assets/index-C8K1L0xv.js",
-  "./assets/index-CT9-E1Sg.js",
-  "./assets/index-KrEYmef3.css",
-  "./assets/react-vendor-CHVyg34E.js",
+  "./assets/index-DAzwnmpE.css",
+  "./assets/index-DC3W8liG.js",
+  "./assets/index-DZWc3ywi.css",
+  "./assets/index-xXHgO03Q.js",
+  "./assets/react-vendor-CsT6Pcf2.js",
+  "./assets/skill-tree-canvas-1DAg8u6o.js",
   "./assets/skill-tree-canvas-B5DZHykP.css",
-  "./assets/skill-tree-canvas-fS4bxG5F.js",
-  "./assets/xml-editor-B_tlCceW.js",
   "./assets/xml-editor-D4zjdeIP.css",
-  "./demo/Airiam.zip",
+  "./assets/xml-editor-DTdWPt2q.js",
   "./favicon-16x16.png",
   "./favicon-32x32.png",
   "./favicon.ico",
@@ -48,6 +47,8 @@ const PRECACHE_URLS = [
   "./help/known-limitations.html",
   "./help/localization-dependencies.html",
   "./help/modes.html",
+  "./help/multi-hero-projects-export.html",
+  "./help/native-runtime-4-2gh.html",
   "./help/privacy.html",
   "./help/real-time-asset-positioning.html",
   "./help/recovery.html",
@@ -68,6 +69,7 @@ const PRECACHE_URLS = [
   "./help/release-notes-4-1d.html",
   "./help/release-notes-4-1e.html",
   "./help/release-notes-4-1f.html",
+  "./help/release-notes-4-2.html",
   "./help/release-notes.html",
   "./help/schema8-release-readiness.html",
   "./help/skill-tree-progression-guidance.html",
@@ -84,7 +86,6 @@ const PRECACHE_URLS = [
   "./index.html",
   "./manifest.webmanifest",
   "./maskable-icon-512.png",
-  "./monaco/.DS_Store",
   "./monaco/vs/base/browser/ui/codicons/codicon/codicon.ttf",
   "./monaco/vs/base/worker/workerMain.js",
   "./monaco/vs/basic-languages/abap/abap.js",
@@ -189,6 +190,17 @@ const PRECACHE_URLS = [
   "./monaco/vs/nls.messages.zh-cn.js",
   "./monaco/vs/nls.messages.zh-tw.js"
 ];
+const SCOPE = new URL(self.registration.scope);
+const KNOWN_URLS = new Set(PRECACHE_URLS.map((entry) => new URL(entry, SCOPE).href));
+function knownRequest(url, navigation) {
+  const key = new URL(url.href);
+  if (navigation) {
+    key.search = "";
+    key.hash = "";
+    if (key.pathname.endsWith("/") && key.href !== SCOPE.href) key.pathname += "index.html";
+  }
+  return KNOWN_URLS.has(key.href) ? key.href : null;
+}
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)).then(() => self.skipWaiting()));
 });
@@ -202,17 +214,22 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
-  if (request.mode === "navigate") {
-    event.respondWith(fetch(request).then((response) => {
-      const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copy));
-      return response;
-    }).catch(() => caches.match("./index.html").then((response) => response || caches.match("./"))));
+  if (url.origin !== SCOPE.origin || !url.pathname.startsWith(SCOPE.pathname)) return;
+  const navigation = request.mode === "navigate";
+  const key = knownRequest(url, navigation);
+  // Precached release assets are immutable: never write an unrelated navigation
+  // response into the application shell or cache arbitrary same-origin responses.
+  if (key) {
+    event.respondWith(caches.open(CACHE_NAME).then(async (cache) => {
+      const cached = await cache.match(key);
+      if (cached) return cached;
+      return fetch(request);
+    }).catch(() => Response.error()));
     return;
   }
-  event.respondWith(caches.match(request).then((cached) => cached || fetch(request).then((response) => {
-    if (response.ok) caches.open(CACHE_NAME).then((cache) => cache.put(request, response.clone()));
-    return response;
-  })));
+  if (request.mode === "navigate") {
+    event.respondWith(fetch(request).catch(() => new Response("This page is not available offline.", {
+      status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" },
+    })));
+  }
 });

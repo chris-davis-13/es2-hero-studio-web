@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.1-beta.6 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -44,6 +44,7 @@
 <a href="localization-dependencies.html">Localization and Dependencies</a>
 <a href="release-export.html">Release and Export</a>
 <a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
     </section>
 
     <section>
@@ -75,15 +76,18 @@
 <a href="release-notes-4-1d.html">4.1D Release Notes</a>
 <a href="release-notes-4-1e.html">4.1E Release Notes</a>
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
 <a href="release-notes-4-1f.html">4.1F Release Notes</a>
     </section>
 
     <section>
       <h2>Maintainer</h2>
-      <a href="github-release.html">GitHub Release Procedure</a>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html">Deploy with GitHub Pages</a>
     </section></nav>
     <main id="content" tabindex="-1"><article><h1 id="es2-hero-studio-user-guide">ES2 Hero Studio user guide</h1>
+<p><strong>Load Demo (Aster Vale)</strong> opens an editable Schema 8 example, including two Innate skills, three skill trees, guided effects, and four original PNG outputs. Save As keeps your copy separate. After the web app has cached its release assets, the demo also works offline. The example is for learning; review its identity and effect references against your installed ES2 data before use in-game.</p>
 <h2 id="guided-creation-and-hero-readiness">Guided creation and Hero Readiness</h2>
 <p>The optional Create Hero wizard provides six short steps for first-time authors. Project Home then tracks Hero Readiness across identity, gameplay, Starting Skills, Skill Tree progression, artwork, localization, and release preparation. Choose <strong>Starter structure</strong> in Skill Tree to compare an optional Fleet Commander, Governor / Administrator, Balanced Generalist, or Advanced Blank framework with the real tree without creating anything. Choose <strong>Check progression</strong> for plain-language reachability and tier guidance. Hero Asset Studio shows the exact required ES2 output sizes and warns when a source is smaller than the largest output. These are guidance features; Release Preflight remains the export authority.</p>
 <h2 id="product-purpose">Product purpose</h2>
@@ -99,15 +103,15 @@
 <p>The header contains project commands, search, Problems, the searchable Learning Center, mode controls, settings, and save status. The Project Explorer organizes workspaces by Create, Review &amp; Export, Advanced, and Developer groups.</p>
 <p>Resizable layouts are stored as application preferences, not project data. Reset them through <strong>Settings → Reset panel layout</strong>.</p>
 <h2 id="hero-library">Hero Library</h2>
-<p>Use Hero Library to create, duplicate, archive, select, and remove heroes. The first public beta supports authoring multiple heroes but exports one hero per mod package.</p>
+<p>Use Hero Library to create, duplicate, archive, select, and remove heroes. Release Preflight lets you choose one or more non-archived heroes, a stable module identifier, and the package preview icon.</p>
 <h2 id="hero-data">Hero Data</h2>
-<p>Hero Data contains three independently resizable sections:</p>
+<p>Hero Data contains three automatically sized sections:</p>
 <ul>
 <li>Identity &amp; Localization</li>
 <li>Gameplay Definition</li>
 <li>Workshop &amp; Package Metadata</li>
 </ul>
-<p>The workspace scrolls as sections grow. Shortened sections receive their own internal scrollbar.</p>
+<p>The workspace scrolls as sections grow. Hero Data no longer has manual resize handles or honors old saved section heights. Interactive canvases and long lists retain their own functional resize controls and viewports.</p>
 <p>Gameplay Definition uses locally indexed ES2 choices instead of requiring raw identifiers for the normal workflow. Affinity, class, and politics use dropdowns; Ship Design adds search; Starting Skills uses a searchable checkbox picker that combines existing ES2 skills and custom project skills. Values from older projects or dependencies that are not in the current catalog are preserved until deliberately replaced. See <a href="guided-gameplay.html">Guided Gameplay Definition</a>.</p>
 <h2 id="asset-studio">Asset Studio</h2>
 <p>Asset Studio validates PNG dimensions, crops source artwork, and can generate required variants. Preserve original source artwork outside the project as an additional backup.</p>
@@ -141,7 +145,9 @@
 <h2 id="search-undo-and-shortcuts">Search, Undo, and shortcuts</h2>
 <p>Use <code>Command+P</code> to open Quick Open and search. Use standard Undo/Redo shortcuts for project-wide editing history. Open the keyboard shortcut reference with the <code>?</code> control in the application header.</p>
 <h2 id="real-time-portrait-positioning">Real-time portrait positioning</h2>
-<p>Hero Asset Studio now keeps drag movement local to the crop canvas while artwork is being repositioned. The image follows the pointer through frame-synchronized drawing, then the final crop is committed when the drag ends. Wheel zoom behaves similarly. Final generated PNGs still use the original source and existing asset pipeline.</p></article><footer>ES2 Hero Studio 0.4.1-beta.6 · Desktop and web beta · Project schema 8</footer></main>
+<p>Hero Asset Studio now keeps drag movement local to the crop canvas while artwork is being repositioned. The image follows the pointer through frame-synchronized drawing, then the final crop is committed when the drag ends. Wheel zoom behaves similarly. Final generated PNGs still use the original source and existing asset pipeline.</p>
+<h2 id="application-data-backup-transfer">Application Data Backup &amp; Transfer</h2>
+<p>In Settings, choose <strong>Application Data Backup &amp; Transfer</strong> to create a private application-data backup ZIP or review a trusted backup. Save and close the current project before applying imported settings or importing recovery copies. Review conflicts and retain the target backup; recent project paths are references, not permission grants. Saved <code>.hsproj</code> files stay where they are. Recovery copies remain separate from active autosaves.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

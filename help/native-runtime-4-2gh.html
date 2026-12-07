@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>4.2G-H Native Runtime Candidate — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.2-beta.2 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html" aria-current="page" class="is-active">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="native-runtime-modernization-security-hardening-4-2g-h">Native Runtime Modernization &amp; Security Hardening — 4.2G-H</h1>
+<p><strong>Development candidate only</strong>. Target version <code>0.4.2-beta.2</code>, project schema <code>8</code>. Do not publish, replace an installed app, or commit as completed. The previous public beta remains unchanged. The exact input archive identifies commit <code>5f37c963501a590f326940af0dec001608372d5f</code> on the local <code>feature/4.2-consolidated-multi-hero-export</code> branch. All 144 reconstructed changed-file hashes match. No original 4.2 patches were reapplied.</p>
+<h2 id="architecture">Architecture</h2>
+<p>The React/Vite authoring engine, schema, multi-hero export, browser runtime and original Electron code remain. The Tauri candidate uses a small explicit invoke/event bridge, native commands for user-selected project and ZIP files, separate read-only game roots and single-use folder-export roots, bounded reads/writes, staged folder exports and separate current/previous recovery snapshots. The Rust backend uses a single-instance plugin and close-request event. Native drag/drop interception is disabled to preserve DOM drop targets; actual WKWebView behavior must be tested. Native local storage uses the Tauri app data directory under <code>tauri-runtime-v1</code>. No migration is performed automatically. No generic shell, network, or filesystem plugin permissions, mobile targets or updater. The minimum macOS 12 setting is a provisional configuration, not tested compatibility. The desktop build lane uses a separate local IPC-aware CSP; existing browser CSP is retained. The stricter native CSP may prevent existing optional remote MediaPipe assets; offline availability and worker/WASM compatibility are release gates.</p>
+<h2 id="scope-and-limits">Scope and limits</h2>
+<p>Rust code and capability configuration are not compiled or validated on this environment. No Cargo.lock exists yet; resolve and review dependencies on the Mac before acceptance. The original npm dependency versions remain locked: the XML parser has known advisories; the new bounded XML guard is mitigation only, not a fix. No lockfile updates were fabricated. Electron remains for historical regression comparison. The development source version is beta.2 but actual native and browser packaging and distribution remain blocked. No native signing, notarization, deployment, GitHub mutation or actual game load has occurred.</p>
+<p>Native parity gaps: migration of legacy recovery, recent list, Chromium localStorage (templates, preferences, search history, cached catalogs, crop and skill-tree settings, crash report), actual native menus/accelerators/quit behavior, close-request timeout fallback, file manager reveal, developer tools, diagnostics and backup retention policy. Candidate advertises no devtools/reveal capabilities. Project/folder backups are conservatively retained, not pruned. Game root refresh may require reauthorization after restart. Path checks are not proof against concurrent hostile filesystem races; review write path and file authorization, symlink handling, native navigation isolation, IPC payload sizes and archive decompression limits. XML guard may reject DTD/entity declarations that an older import accepted. Verify compatibility against real local game data and user files. No guarantee of native feature parity until accepted.</p>
+<h2 id="safe-local-validation">Safe local validation</h2>
+<p>Do not use the existing app&#039;s storage for test fixtures. Keep the original installed app and its data untouched. Save projects through the previous app as <code>.hsproj</code> and export template libraries as <code>.hstemplates</code>; keep independent copies. Reindex local catalogs in the new candidate only after explicit folder selection. Do not directly copy Chromium storage into WKWebView. A consent-based migration and rollback workflow must be implemented and tested before public release.</p>
+<p>Run <code>npm ci</code>, <code>npm run test:beta</code>, <code>npm run build</code>, <code>npm run test:4.2:ui</code> for the comparison lane, then <code>npm run test:4.2gh</code>. Check <code>node -v</code>, <code>npm -v</code>, <code>rustc --version</code>, <code>cargo --version</code>, <code>cargo tauri --version</code>, <code>xcode-select -p</code>, <code>xcodebuild -version</code>. On Apple Silicon macOS only, <code>npm run test:tauri:rust</code>, <code>npm run build:tauri:arm64</code> (development binary, not an installer). Do not bypass failures. Do not modify the previous application or its data. The Rust backend and actual WKWebView require native testing. The old UI acceptance script remains an Electron comparison check, not a Tauri UI test.</p>
+<h2 id="required-release-gates">Required release gates</h2>
+<ul>
+<li>Compile, lock and audit Rust dependencies. Deliberately migrate fast-xml-parser and build dependencies; full and production npm audit, Rust audit, import compatibility and archive/resource limits. Remove Electron and obsolete packaging only after replacement parity; verify actual packaged runtime.</li>
+<li>Implement and verify safe user-authorized legacy storage migration, native menus, graceful quit, close fallback, backup retention, diagnostics, safe native reveal and offline optional asset behavior. Validate navigation and filesystem security including rollback on injected failures. Native and browser real renderer tests, all previous tests including 24+11 core tests and equivalent six WKWebView checks. Do not treat source or mocked transport checks as actual UI/native acceptance.</li>
+<li>Measure package size, minimum macOS, native startup, save/reopen/recovery, signed or explicitly agreed unsigned app/DMG/ZIP, browser static build and offline use. Verify project schema 8, 52 help pages, all packaging manifests/checksums. Confirm actual two-hero mod in ES2 after migration. No release publication or source merge until user authorizes after gates pass. No 4.3, 4.4, 4.5 or mobile development pulled forward.</li>
+</ul>
+<p>Reference: official Tauri 2 config, capabilities and dialog plugin documentation at https://v2.tauri.app/ . See the private cumulative handoff for historical evidence and exact prior acceptance results.</p>
+<h2 id="stage-a-corrective-candidate-validated-source-continuation">Stage A corrective candidate — validated source continuation</h2>
+<p>The preceding original candidate notes describe its initial state. Subsequent user-supplied Mac results confirmed the full cumulative regression, production build, six Electron renderer checks, Rust compilation (three tests), initial Tauri launch and XML parser 5.12.1 with zero reported production npm vulnerabilities. Cargo.lock is now supplied. These are baseline results, not validation of the Stage A patch.</p>
+<p>Stage A adds scoped retention of ten new Tauri project backups and five new Tauri export backups per filename/mod folder (best effort after successful write, legacy backups untouched); recovery envelope checks; guarded close/quit and macOS native menu actions; a portable desktop transfer workflow for nine allowlisted storage keys; and a backup-before-import conflict policy. Recovery snapshots are exported as separate project files and recent paths as a reference list; neither is silently restored or authorized. IndexedDB/browser origin storage stays separate. The transfer workflow requires launching the retained Electron development app against the intended profile and checking that its data is present before export. If not, use the original app&#039;s project/template export and preserve the entire legacy profile; do not copy raw database files. Extract the private ZIP in Finder; import only desktop-settings.json from a trusted backup. Export a separate target backup before applying, keep originals, and restart before editing. A failed or incomplete backup blocks import. Open the recovery .hsproj files manually and reopen recent projects explicitly. Do not choose the same filename for the source transfer and target backup.</p>
+<p>This is a partial Stage A implementation, not final parity certification: macOS compilation and real menu/quit/transfer/retention tests are required. Native reveal, developer tools, close listener failure fallback, complete migration of native recovery/recent records and raw IndexedDB, offline optional assets, and full native security acceptance remain unresolved. No production dependency or lockfile changes are included in Stage A; Electron retained, release hold enforced.</p>
+<h2 id="stage-b-security-and-native-parity-candidate-partial">Stage B security and native-parity candidate (partial)</h2>
+<p>The 648-file Stage A source archive matches every hash in the Stage A manifest. User-supplied acceptance evidence confirms 219 automated checks (including five native Rust tests) and 12 manual checks for that baseline. This is not evidence for the new Stage B changes.</p>
+<p>Stage B adds a shared ZIP reader to mod imports, previous-export comparisons and direct desktop-transfer ZIP imports. It validates central and local headers, paths, case/Unicode-normalization collisions, file types, entry counts, compressed and declared expanded sizes before decompression; actual decompressed bytes and CRC are checked before returning files. Limits: 128 MiB input, 256 MiB expanded aggregate, 128 MiB per entry, 4096 entries, 32 path components, 1024 characters per path. ZIP64, split/encrypted ZIPs, unsupported methods, special files and non-UTF-8 names are rejected. These limits constrain collected output, not all transient parser/renderer memory or CPU. Test real legacy mod ZIPs; rejected archives remain unchanged. Existing XML guard stays in place. Do not import untrusted data until acceptance is complete.</p>
+<p>Native Finder reveal is limited to a project opened or saved in this session or a successfully saved export; no unrestricted shell capability. A renderer readiness handshake and generation-bound close decisions reject stale replies and keep the window open on failure. An unanswered close request expires after 120 seconds. A slow save can exceed that timeout; retry close once the save completes. If the listener fails, the title reports the blocked close; preserve work, do not force quit unsaved data. Real macOS lifecycle testing is required.</p>
+<p>Desktop transfer ZIPs may be selected directly without extraction. Settings retain the backup-before-import and conflict-review process. Recovery copies can be imported individually to two separate native legacy slots; identical input is idempotent, occupied slots refuse replacement. Active autosave rotation never deletes these imported copies. Recovery Center can restore or explicitly delete them. Recent paths are displayed only as references; reopen files through the native picker to authorize them. Raw Chromium/WKWebView databases and browser IndexedDB are not copied. Existing Electron app/data remain untouched. Keep independent backups and test with disposable profiles/projects first.</p>
+<p>Node 20 is no longer supported by Node.js; move to a supported LTS line (Node 22 or 24) in a controlled separate validation step. See <a href="https://nodejs.org/en/about/previous-releases" target="_blank" rel="noopener noreferrer">Node.js release schedule</a>. The existing npm and Cargo lockfiles are deliberately unchanged in this partial candidate: registry resolution and Rust compilation are unavailable in the authoring environment. Electron remains as a comparison/transfer lane until replacement acceptance; no Electron/Vite dependency upgrade or removal is claimed. The native content security policy still blocks remote optional MediaPipe assets; local-model availability and provenance, native navigation/IPC review, final Rust/npm security remediation and packaged-app testing remain release gates. Run <code>npm run audit:stage-b</code> after installing cargo-audit if needed; it collects private reports on Desktop and does not fix packages. Inspect all exit codes and report findings. See <a href="https://github.com/rustsec/rustsec/tree/main/cargo-audit" target="_blank" rel="noopener noreferrer">RustSec cargo-audit</a>. No <code>npm audit fix --force</code>, no blind lockfile regeneration, no publishing.</p>
+<h2 id="stage-b-retirement-and-interface-candidate-current">Stage B retirement and interface candidate (current)</h2>
+<p>The 658-file Stage B baseline is verified against the prior corrective manifest. User-reported native acceptance, actual Electron application-data migration (335 cached ES2 skills), zero production npm vulnerabilities and zero Rust vulnerabilities are evidence for that baseline, not this patch. The active launch path now selects Tauri or the browser, not Electron; the old installed app and data are not changed. The six retired direct development dependencies are removed from the active npm lock; historical Electron sources, package configuration fixture and original UI runner remain for provenance. Legacy Electron packaging commands are explicitly blocked. The ten prior renderer behaviors are carried into a Playwright WebKit browser suite with two additional notes/preflight checks. This is not a native WKWebView automation claim. Native manual acceptance remains mandatory.</p>
+<p>Hero Data is content-sized. Preflight groups blockers and recommendations. Generate release notes drafts editable text from selected heroes and actual data (no AI or fabricated skills). Preview/cancel does not modify existing notes. Automatic Innate and canonical skill generation remains Milestone 4.4. Application Data Backup &amp; Transfer explains the closed-project requirement, and wrong <code>.hsproj</code> selection has a specific error. Duplicate scans run before regressions and before/after the native build; cause of the numbered copies remains unknown.</p>
+<p>Use current Node.js 24 LTS (https://nodejs.org/en/download). From the patched repository, <code>npm run modernize:stage-b</code> resolves exact compatible Vite 7.3, React plugin 5 and Playwright 1.65.2 pins in a temporary Desktop staging directory. It preserves the pre-resolution manifests, rejects unexpected production lock changes, and applies only reviewed scope; no blind audit fix. See https://vite.dev/releases and https://playwright.dev/docs/browsers. Next run <code>npm ci</code>, <code>npx --no-install playwright install webkit</code>, <code>npm run test:beta</code>, <code>npm run build</code>, <code>npm run test:4.2:ui</code>, <code>npm run test:tauri:rust -- --locked</code>, <code>npm run build:tauri:arm64</code>. New UI checks and dependency resolution require the Mac; do not interpret a failed/missing check as a pass. <code>npm run audit:stage-b</code> records fresh full, production and Rust audits plus macOS/all-platform Rust ancestry. Chrono and the zbus/zvariant warning assessment remains open. The current authoring environment cannot fetch dependencies or run Rust/macOS, so no updated security score is claimed. No release publication, commit, push, app replacement or 4.4 skill-generation work.</p>
+<h2 id="stage-b-rust-maintenance-candidate">Stage B Rust maintenance candidate</h2>
+<p>The security-remediated 666-file source snapshot retains Node 24, Vite 7.3.8 and the nine npm development-package updates. The last local regression passed 251 grouped checks. Final active npm audit output must still be captured. Native file metadata and recent-project timestamps now use the already locked Time 0.3.55 version rather than direct Chrono, preserving UTC RFC 3339 strings (including +00:00 and historical fractional precision). Four new Rust tests and one source regression cover the timestamp change. The original Cargo.lock is intentionally retained until the isolated Cargo resolver trial has been reviewed. An optional Chrono entry may remain through serde_with even after it leaves the active target tree; audit warnings must not be hidden.</p>
+<p>The three Linux-only D-Bus maintenance warnings are deferred pending a compatible upstream single-instance plugin release that supports zbus 6. The installed 2.5.5 plugin declares Linux zbus 5.9; do not force a major version or disable single-instance handling. No reported Rust vulnerabilities in the previous audit; rerun it after the candidate is resolved. Duplicate-file scans remain mandatory, original cause unresolved. Retain quarantine and do not automatically delete duplicates. Release hold remains.</p>
+<h2 id="stage-c3-consolidated-release-candidate">Stage C3 consolidated release candidate</h2>
+<p>Earlier candidate notes are historical. Stage A/B acceptance, C1 packaging and six benchmark trials, C2 static security and native offline 4/4, and corrected isolated Chromium offline 20/20 are recorded in the certification record. This candidate incorporates the validated service-worker correction and replaces the retired demo with Aster Vale, a single editable Schema 8 project with six custom definitions, two Innates, three populated trees, original artwork and two locales. The local consolidated build must pass the cumulative suite, Rust tests, WebKit renderer, fresh audits, real nested-path Chromium offline demo tests, and package integrity checks before source promotion. No further benchmark or dedicated game launch is required. Actual gameplay compatibility and local identity/effect mapping are not established by application validation. Retain the existing installed apps, project files and backups. Public signing, notarization and publication remain separately authorized decisions.</p></article><footer>ES2 Hero Studio 0.4.2-beta.2 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>
