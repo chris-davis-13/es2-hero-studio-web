@@ -1,21 +1,21 @@
-/* ES2 Hero Studio Web Beta 0.4.2-beta.2 */
-const CACHE_NAME = "es2-hero-studio-web-0.4.2-beta.2-efb3f695571907fe";
+/* ES2 Hero Studio Web Beta 0.4.3-beta.1 */
+const CACHE_NAME = "es2-hero-studio-web-0.4.3-beta.1-3fd7fef5f6c01f4c";
 const PRECACHE_URLS = [
   "./",
   "./apple-touch-icon.png",
   "./assets/AssetStudio-C6304kZ9.css",
-  "./assets/AssetStudio-CmcIYJeE.js",
+  "./assets/AssetStudio-DjaOu-Dx.js",
   "./assets/ES2-Hero-Studio-Public-Beta-Example-DJZ6pnHf.hsproj",
   "./assets/SkillTreeEditor-1UJr3JV3.css",
-  "./assets/SkillTreeEditor-pg-wz-67.js",
-  "./assets/XMLPreview-nM0O2Bz6.js",
+  "./assets/SkillTreeEditor-BaChGfWw.js",
+  "./assets/XMLPreview-BJaKKW_r.js",
   "./assets/XMLPreview-pm09Z4lY.css",
   "./assets/archive-tools-DLKSJRCq.js",
   "./assets/codicon-DCmgc-ay.ttf",
+  "./assets/index-CbOZURft.js",
   "./assets/index-DAzwnmpE.css",
-  "./assets/index-DC3W8liG.js",
-  "./assets/index-DZWc3ywi.css",
-  "./assets/index-xXHgO03Q.js",
+  "./assets/index-DbJlDJL8.css",
+  "./assets/index-xJKo_ANp.js",
   "./assets/react-vendor-CsT6Pcf2.js",
   "./assets/skill-tree-canvas-1DAg8u6o.js",
   "./assets/skill-tree-canvas-B5DZHykP.css",
@@ -70,6 +70,7 @@ const PRECACHE_URLS = [
   "./help/release-notes-4-1e.html",
   "./help/release-notes-4-1f.html",
   "./help/release-notes-4-2.html",
+  "./help/release-notes-4-3.html",
   "./help/release-notes.html",
   "./help/schema8-release-readiness.html",
   "./help/skill-tree-progression-guidance.html",

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>4.3 Release Notes and Mod Integration — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.3-beta.1 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-3.html" aria-current="page" class="is-active">4.3 Release Notes and Mod Integration</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="milestone-4-3-advanced-mod-integration-project-intelligence">Milestone 4.3 — Advanced Mod Integration &amp; Project Intelligence</h1>
+<p>Version <code>0.4.3-beta.1</code> — C5 local acceptance complete; browser release preparation. Project Schema 8 and Tauri 2 retained.</p>
+<h2 id="help-and-productivity">Help and productivity</h2>
+<ul>
+<li>Learn still opens Learning Center. The keyboard icon opens Keyboard Shortcuts. The question-mark button and <code>?</code> key open the bundled Help viewer; native Help menu includes the same action. The viewer loads only bundled documentation pages and renders allowlisted elements; external links are displayed as text.</li>
+<li>Version Assistant previews a major/minor/patch increment for a standard version. Apply explicitly; use project Undo if needed. A prerelease suffix is removed when incrementing the selected component. It never increments during export without explicit application.</li>
+</ul>
+<h2 id="installed-mod-intelligence">Installed mod intelligence</h2>
+<p>Release Preflight includes installed-mod comparison. C4 detects standard Community, Workshop and base-game Public locations using the standard Steam roots, without reading XML. Native users confirm the selected directory in a native dialog; custom directories remain supported. Browser users select directories or bounded ZIPs. The source list retains names and available paths after the picker resets. Add to inventory is enabled by default; turn it off to replace the inventory. Exact repeated source selections are refused while appending. Browser sources expose names rather than absolute paths; avoid importing overlapping collections. Inventories remain session-local in the workspace and separate from Schema 8 projects. Scan progress, errors, cancellations and per-source counts are shown in the panel; failed imports preserve existing results. Scan errors are shown and analysis is incomplete. A 32 MiB XML/4,096 XML-file/100,000-definition limit applies to combined inventory. Counts report XML examined, including malformed files, not successful parse totals.</p>
+<p>Compare selected hero package generates read-only XML analysis; a structurally valid selection may be compared before release validation passes. Such results are explicitly marked draft/partial, with blocking checks listed. This does not authorize export or installation. Supported top-level definitions are compared by type, name and localization scope, not filename alone. File overlap is advisory. Unresolved references may be provided by DLC or omitted game data. Analysis is conservative; not every ES2 definition or reference family is supported. Runtime module collisions are flagged; effective load order, declared dependency compatibility, and engine behavior are not established by this report.</p>
+<p>The Findings filter, Search findings field and Export Conflict Report (JSON) button are always visible but disabled until a current report is available. A project edit marks the previous report stale; rerun comparison to enable export. Native reports use a dedicated Save As dialog with the existing write protections, including custom scan roots for the current native session; browser reports use a local download. The JSON contains the complete bounded report, not just the filtered page, and may include absolute local paths in the native edition. Do not share it without checking the contents. No proprietary XML is bundled.</p>
+<h2 id="reviewed-installation-native-acceptance-hold">Reviewed installation — native acceptance hold</h2>
+<p>Live installation is disabled by default. The experimental native transaction requires a separately approved macOS acceptance run. It supports only the audited macOS Application Support Community path, selected in a native dialog. It verifies package identity and a SHA-256 file manifest, refuses foreign/modified/untracked files, reviews paths and rechecks fingerprints before writing. It preserves old packages and staging outside Community under <code>.hero-studio-install-backups</code>. Rollback of the most recent operation is session-only; retained directories remain available for manual recovery. Older mods without a verified Hero Studio manifest cannot be replaced. No Workshop writes, game/save modification, or load-order changes. Generic native export cannot target the active Community or Workshop tree. Use validated ZIP or an isolated clean-folder export instead. Do not enable live installation until native and real renderer acceptance and a disposable test package have passed. Concurrent hostile filesystem changes are not fully eliminated; quit ES2 before installation.</p>
+<h2 id="xml-reliability">XML reliability</h2>
+<p>XML 1.0 character and entity checks now reject raw ampersands, invalid numeric references, and illegal characters, while preserving valid entities, comments and CDATA. Browser DOM validation supplements existing parser validation. Installed XML scan errors remain warnings; no original mods are repaired or rewritten. The confirmed Oyita Nilfey case is covered by a regression fixture with equivalent synthetic text.</p>
+<h2 id="release-status">Release status</h2>
+<p>C4 passed 26/26 native and 3/3 browser manual acceptance checks, the cumulative JavaScript regression, 21/21 Rust tests, automated browser acceptance including offline Help, and verification of the 306-file browser package. C5 upgraded serde_json to 1.0.157 and serde, serde_core and serde_derive to 1.0.230. The subsequent Rust audit reported zero vulnerabilities and four allowed unmaintained dependency warnings; 21/21 post-C5 Rust tests passed and the user reported a successful native launch. The previous npm audit reported zero vulnerabilities. Browser release assembly is enabled; the final regenerated package must pass verification before publication. Native public distribution and live Community installation remain held. Hosted release acceptance remains outstanding. See <code>docs/4.3-Deployment.md</code>.</p></article><footer>ES2 Hero Studio 0.4.3-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>
