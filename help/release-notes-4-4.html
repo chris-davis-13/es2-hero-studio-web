@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>4.4 Intelligent Hero Authoring — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.4-beta.1 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-3.html">4.3 Release Notes and Mod Integration</a>
+<a href="release-notes-4-4.html" aria-current="page" class="is-active">4.4 Intelligent Hero Authoring</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="milestone-4-4-intelligent-hero-authoring-guided-generation">Milestone 4.4 — Intelligent Hero Authoring &amp; Guided Generation</h1>
+<p>Version: <code>0.4.4-beta.1</code> Project schema: <code>8</code> Status: Local regression and native/browser functional acceptance passed on December 18, 2026. Public browser deployment awaits approval.</p>
+<h2 id="getting-started">Getting started</h2>
+<p>Open Hero Data and expand Intelligent Hero Authoring. The native app uses read-only installed-game discovery; in the browser, choose the installed game folder when prompted. The Public data folder is part of the installed game, not the Community or Workshop mod directory. Browser access requires a user-authorized folder selection.</p>
+<p>Describe the hero&#039;s background, role, abilities and values. Generate recommendations, review the indexed affinity, class, politics, ship design, two innate skills where supported, and three skill-tree plans. Generate Alternative Recommendations explores equally ranked eligible options; Reset to original recommendations restores the initial tie-breaking sequence. Advanced mode retains the reproducible seed. Protect existing sections before generation if desired.</p>
+<p>The local knowledge-based engine weighs indexed descriptions and recognized themes; it is not a generative language model. A biography match is stronger than possible name-based evidence, and compatible progression fills verified observed stages when a direct match is lacking. Quest/event-looking identifiers or missing skill descriptions make an innate pair review-required. The observed pair can be inspected and explicitly selected but is not included in Select recommended sections. This is a conservative heuristic, not a definitive quest-restriction classifier. Review the original skill references and effects before export.</p>
+<p>Choose the sections to apply. Changes are a single undoable project edit and do not replace the hero&#039;s saved biography or artwork. Suggested progression connections are authored, not recovered native prerequisites. Check Skill Tree and release preflight before exporting.</p>
+<h2 id="browser-catalog-persistence-and-project-reopening">Browser catalog persistence and project reopening</h2>
+<p>Connected game catalogs are stored locally. Refreshing without another folder prompt, followed by successful generation, confirms catalog persistence. Project files are separate: an upload without a persistent file handle may need to be selected again after refresh. Recent lists show prior files, but cannot reopen a plain upload without the user&#039;s access. Download regular project backups; use Recovery Center for available autosaves. C4 does not change existing project restoration or storage policies.</p>
+<h2 id="release-boundary">Release boundary</h2>
+<p>This milestone adds no model download, external API, dependencies, project schema migration or automatic writes to the game. Local browser release assembly is enabled; publish only after the full local regression, final native/browser acceptance, strict ZIP/package integrity checks and explicit approval. Native public distribution and live Community installation remain held. Historical 4.3 release records remain intact.</p></article><footer>ES2 Hero Studio 0.4.4-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>
