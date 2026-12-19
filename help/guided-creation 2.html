@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>Guided Creation and Hero Readiness — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.3-beta.1 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html" aria-current="page" class="is-active">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-3.html">4.3 Release Notes and Mod Integration</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="guided-creation-experience">Guided Creation Experience</h1>
+<p>Milestone 4.0I refines the beginner experience around three questions: <strong>What does this mean? What should I choose? What should I do next?</strong> The new guidance is optional and advisory. It does not replace Project Health, XML validation, or Release Preflight.</p>
+<h2 id="optional-six-step-create-hero-wizard">Optional six-step Create Hero wizard</h2>
+<p>Choose <strong>Create Hero</strong> to open the guided workflow:</p>
+<ol>
+<li><strong>Identity &amp; presentation</strong> — name, description, and an optional knowledge profile.</li>
+<li><strong>Gameplay role</strong> — review editable affinity, class, politics, and ship-design recommendations.</li>
+<li><strong>Starting skills</strong> — decide whether to review the searchable Starting Skills picker immediately after creation or later.</li>
+<li><strong>Skill progression</strong> — choose a non-binding starter structure such as Fleet Commander, Governor / Administrator, Balanced Generalist, or Advanced Blank Hero.</li>
+<li><strong>Artwork</strong> — review the four required ES2 image outputs and decide whether to prepare artwork next.</li>
+<li><strong>Review</strong> — confirm the starting choices and create the hero.</li>
+</ol>
+<p>The wizard stores its structural recommendation as guidance metadata. It does <strong>not</strong> create fake placeholder skills or lock the hero to a faction profile.</p>
+<h2 id="hero-readiness">Hero Readiness</h2>
+<p>Project Home now shows <strong>Hero Readiness</strong>, a seven-area checklist:</p>
+<ul>
+<li>Hero identity</li>
+<li>Gameplay profile</li>
+<li>Starting skills</li>
+<li>Skill progression</li>
+<li>Hero artwork</li>
+<li>Visible text / localization</li>
+<li>Release readiness</li>
+</ul>
+<p>Readiness distinguishes between:</p>
+<ul>
+<li><strong>Ready</strong> — the guided area has enough information to continue.</li>
+<li><strong>Needs attention</strong> — an important authoring area is incomplete.</li>
+<li><strong>Review</strong> — a recommendation worth checking, but not necessarily an export blocker.</li>
+</ul>
+<p>The <strong>Next</strong> button opens the most useful unfinished workspace. Release Preflight remains the authority on whether a package can be exported.</p>
+<h2 id="context-aware-recommendations">Context-aware recommendations</h2>
+<p>Project Home can surface recommendations derived from the active hero, including:</p>
+<ul>
+<li>a Starting Skill that is not represented in the Skill Tree;</li>
+<li>a Skill Tree with no Tier 1 entry point;</li>
+<li>gameplay choices that differ from the selected faction guidance profile; and</li>
+<li>skill themes associated with the selected knowledge profile.</li>
+</ul>
+<p>These recommendations are deliberately non-blocking. An unusual combination may be exactly what the mod author intends.</p>
+<h2 id="check-skill-tree-progression">Check Skill Tree progression</h2>
+<p>In Skill Tree, choose <strong>Check progression</strong>. Hero Studio explains:</p>
+<ul>
+<li>how many skills are reachable from the current entry points;</li>
+<li>whether Starting Skills are represented in the tree;</li>
+<li>higher-tier skills with no prerequisite;</li>
+<li>prerequisite links that move to the same or an earlier tier;</li>
+<li>prerequisite links that skip one or more tiers; and</li>
+<li>skills that may be unreachable from the current starting/Tier 1 path.</li>
+</ul>
+<p>Use <strong>Show skill</strong> to jump to an affected node. This is structural guidance, not a game-balance rule.</p>
+<h2 id="guided-artwork-requirements">Guided artwork requirements</h2>
+<p>Hero Asset Studio now places the required output sizes beside the source-image workflow:</p>
+<ul>
+<li>Large — 360 × 180</li>
+<li>Medium — 180 × 240</li>
+<li>Mood — 1324 × 712</li>
+<li>Mod Icon — 430 × 430</li>
+</ul>
+<p>Milestone 4.0L expands this into <strong>Artwork Requirement Guidance</strong>. Choose <strong>Review artwork requirements</strong> to see the required package path, current-crop source enlargement, approximate framing pressure, output status, and a suggested next action for each of the four outputs. These cues are advisory; the existing asset validator and Release Preflight remain authoritative for blocking export issues.</p>
+<h2 id="starter-structures">Starter structures</h2>
+<p>The Create Hero wizard includes four structural starting points:</p>
+<ul>
+<li><strong>Fleet Commander</strong></li>
+<li><strong>Governor / Administrator</strong></li>
+<li><strong>Balanced Generalist</strong></li>
+<li><strong>Advanced Blank Hero</strong></li>
+</ul>
+<p>These still create no fake Skill Tree nodes or prerequisites. Milestone 4.0M adds a guidance-only preview to Step 4 and makes the selected structure available later from <strong>Skill Tree → Starter structure</strong>. There you can compare the framework with real skills already in the tree, review author decisions, and safely switch structures. Switching changes optional guidance metadata only; the actual Skill Tree, Starting Skills, gameplay fields, definitions, and effects remain untouched. See <a href="starter-hero-structures.html">Starter Hero Structures</a>.</p>
+<h2 id="compatibility">Compatibility</h2>
+<p>4.0I keeps project schema version 7. Existing <code>.hsproj</code> files require no migration. Guided metadata is optional, and existing hero definitions, templates, ES2 catalog references, exports, recovery snapshots, and browser projects remain compatible.</p>
+<h2 id="4-0j-relationship-aware-recommendations">4.0J — Relationship-Aware Recommendations</h2>
+<p>4.0J extends the 4.0I Hero Readiness experience with active-hero relationship guidance. It compares existing metadata, direct skills, Skill Tree evidence, configured effects, and gameplay contexts, then surfaces advisory connections and tensions without modifying the project or claiming authoritative balance. The existing 4.0I Hero Wizard remains unchanged.</p>
+<h2 id="4-0k-skill-tree-progression-guidance">4.0K — Skill Tree Progression Guidance</h2>
+<p>4.0K deepens the existing <strong>Check progression</strong> workflow instead of adding a second checker. The panel now explains entry branches, shortest prerequisite routes, shared gateway skills, terminal endpoints, disconnected progression islands, Starting Skill coverage, and the earlier tier/reachability findings in one place. <strong>Explain a skill path</strong> answers “How do I reach this?” for any node without changing the tree. Gateway and endpoint summaries describe structure rather than balance; unusual trees remain allowed.</p>
+<h2 id="4-0m-starter-hero-structures">4.0M — Starter Hero Structures</h2>
+<p>4.0M turns the previously stored starter-profile choice into persistent Skill Tree guidance. The new panel compares a selected framework with the real tree and recommends the next structural decision without modifying project content.</p></article><footer>ES2 Hero Studio 0.4.3-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,325 @@
+{
+  "format": "es2-hero-studio-help-site",
+  "version": 1,
+  "applicationVersion": "0.4.3-beta.1",
+  "documents": [
+    {
+      "slug": "index",
+      "title": "Documentation",
+      "source": "docs/Documentation-Index.md",
+      "group": "Start"
+    },
+    {
+      "slug": "installation",
+      "title": "Install on macOS",
+      "source": "docs/Installation-macOS.md",
+      "group": "Start"
+    },
+    {
+      "slug": "browser-beta",
+      "title": "Use the Browser Beta",
+      "source": "docs/Browser-Public-Beta.md",
+      "group": "Start"
+    },
+    {
+      "slug": "getting-started",
+      "title": "Getting Started",
+      "source": "docs/Getting-Started.md",
+      "group": "Start"
+    },
+    {
+      "slug": "user-guide",
+      "title": "User Guide",
+      "source": "docs/User-Guide.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "templates-guidance",
+      "title": "Templates and Contextual Guidance",
+      "source": "docs/Templates-and-Contextual-Guidance.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "es2-skill-catalog",
+      "title": "ES2 Skill Catalog",
+      "source": "docs/ES2-Skill-Catalog.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "complete-hero-skill-system",
+      "title": "Complete Hero Skill System",
+      "source": "docs/Complete-Hero-Skill-System.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "hero-skill-eligibility",
+      "title": "Hero Skill Eligibility",
+      "source": "docs/Hero-Skill-Eligibility.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "innate-skills",
+      "title": "Innate Skills",
+      "source": "docs/Innate-Skills.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "three-tree-workspace",
+      "title": "Three-Tree Workspace",
+      "source": "docs/Three-Tree-Workspace.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "guided-gameplay",
+      "title": "Guided Gameplay Definition",
+      "source": "docs/Guided-Gameplay-Definition.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "guided-creation",
+      "title": "Guided Creation and Hero Readiness",
+      "source": "docs/Guided-Creation-Experience.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "skill-tree-progression-guidance",
+      "title": "Skill Tree Progression Guidance",
+      "source": "docs/Skill-Tree-Progression-Guidance.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "artwork-requirement-guidance",
+      "title": "Artwork Requirement Guidance",
+      "source": "docs/Artwork-Requirement-Guidance.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "real-time-asset-positioning",
+      "title": "Real-Time Asset Positioning",
+      "source": "docs/Real-Time-Asset-Positioning.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "starter-hero-structures",
+      "title": "Starter Hero Structures",
+      "source": "docs/Starter-Hero-Structures.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "relationship-aware-recommendations",
+      "title": "Relationship-Aware Recommendations",
+      "source": "docs/Relationship-Aware-Recommendations.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "modes",
+      "title": "Basic and Advanced Modes",
+      "source": "docs/Basic-and-Advanced-Modes.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "import-xml",
+      "title": "Import and XML Safety",
+      "source": "docs/Import-and-XML-Safety.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "localization-dependencies",
+      "title": "Localization and Dependencies",
+      "source": "docs/Localization-and-Dependencies.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "release-export",
+      "title": "Release and Export",
+      "source": "docs/Release-and-Export.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "keyboard-accessibility",
+      "title": "Keyboard and Accessibility",
+      "source": "docs/Keyboard-and-Accessibility.md",
+      "group": "Support"
+    },
+    {
+      "slug": "troubleshooting",
+      "title": "Troubleshooting",
+      "source": "docs/Troubleshooting.md",
+      "group": "Support"
+    },
+    {
+      "slug": "recovery",
+      "title": "Reliability and Recovery",
+      "source": "docs/Reliability-Recovery.md",
+      "group": "Support"
+    },
+    {
+      "slug": "known-limitations",
+      "title": "Known Limitations",
+      "source": "docs/Known-Limitations.md",
+      "group": "Release"
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy and Local Processing",
+      "source": "docs/Privacy-and-Local-Processing.md",
+      "group": "Release"
+    },
+    {
+      "slug": "feedback",
+      "title": "Beta Feedback",
+      "source": "docs/Beta-Feedback.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes",
+      "title": "Desktop Release Notes",
+      "source": "docs/Public-Beta-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "web-release-notes",
+      "title": "Web Release Notes",
+      "source": "docs/Web-Public-Beta-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0f",
+      "title": "4.0F Release Notes",
+      "source": "docs/4.0F-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0g",
+      "title": "4.0G Release Notes",
+      "source": "docs/4.0G-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0h",
+      "title": "4.0H Release Notes",
+      "source": "docs/4.0H-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0i",
+      "title": "4.0I Release Notes",
+      "source": "docs/4.0I-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0j",
+      "title": "4.0J Release Notes",
+      "source": "docs/4.0J-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0k",
+      "title": "4.0K Release Notes",
+      "source": "docs/4.0K-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0l",
+      "title": "4.0L Release Notes",
+      "source": "docs/4.0L-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0m",
+      "title": "4.0M Release Notes",
+      "source": "docs/4.0M-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-0n",
+      "title": "4.0N Release Notes",
+      "source": "docs/4.0N-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-1a",
+      "title": "4.1A Release Notes",
+      "source": "docs/4.1A-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-1b",
+      "title": "4.1B Release Notes",
+      "source": "docs/4.1B-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-1c",
+      "title": "4.1C Release Notes",
+      "source": "docs/4.1C-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-1d",
+      "title": "4.1D Release Notes",
+      "source": "docs/4.1D-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "canonical-tree-catalog-integration",
+      "title": "Canonical Tree Catalog Integration",
+      "source": "docs/Canonical-Tree-Catalog-Integration.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "release-notes-4-1e",
+      "title": "4.1E Release Notes",
+      "source": "docs/4.1E-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "schema8-release-readiness",
+      "title": "Schema-8 Release Readiness",
+      "source": "docs/Schema-8-Release-Readiness.md",
+      "group": "Release"
+    },
+    {
+      "slug": "multi-hero-projects-export",
+      "title": "Multi-Hero Projects and Export",
+      "source": "docs/Multi-Hero-Projects-and-Export.md",
+      "group": "Authoring"
+    },
+    {
+      "slug": "native-runtime-4-2gh",
+      "title": "4.2G-H Native Runtime Candidate",
+      "source": "docs/4.2GH-Native-Runtime-Candidate.md",
+      "group": "Maintainer"
+    },
+    {
+      "slug": "release-notes-4-3",
+      "title": "4.3 Release Notes and Mod Integration",
+      "source": "docs/4.3-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-2",
+      "title": "4.2 Release Notes",
+      "source": "docs/4.2-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-1f",
+      "title": "4.1F Release Notes",
+      "source": "docs/4.1F-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "github-release",
+      "title": "GitHub Release Procedure",
+      "source": "docs/GitHub-Public-Beta-Release.md",
+      "group": "Maintainer"
+    },
+    {
+      "slug": "web-deployment",
+      "title": "Deploy with GitHub Pages",
+      "source": "docs/Web-Deployment-GitHub-Pages.md",
+      "group": "Maintainer"
+    }
+  ]
+}
