@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>4.6 Compatibility and Reviewed Deployment — ES2 Hero Studio</title>
+  <link rel="icon" href="assets/icon-32.png" type="image/png" />
+  <link rel="stylesheet" href="assets/help.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.6-beta.1 public beta documentation</small></span></a>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Documentation">
+    <section>
+      <h2>Start</h2>
+      <a href="index.html">Documentation</a>
+<a href="installation.html">Install on macOS</a>
+<a href="browser-beta.html">Use the Browser Beta</a>
+<a href="getting-started.html">Getting Started</a>
+    </section>
+
+    <section>
+      <h2>Authoring</h2>
+      <a href="user-guide.html">User Guide</a>
+<a href="templates-guidance.html">Templates and Contextual Guidance</a>
+<a href="es2-skill-catalog.html">ES2 Skill Catalog</a>
+<a href="complete-hero-skill-system.html">Complete Hero Skill System</a>
+<a href="hero-skill-eligibility.html">Hero Skill Eligibility</a>
+<a href="innate-skills.html">Innate Skills</a>
+<a href="three-tree-workspace.html">Three-Tree Workspace</a>
+<a href="guided-gameplay.html">Guided Gameplay Definition</a>
+<a href="guided-creation.html">Guided Creation and Hero Readiness</a>
+<a href="skill-tree-progression-guidance.html">Skill Tree Progression Guidance</a>
+<a href="artwork-requirement-guidance.html">Artwork Requirement Guidance</a>
+<a href="real-time-asset-positioning.html">Real-Time Asset Positioning</a>
+<a href="starter-hero-structures.html">Starter Hero Structures</a>
+<a href="relationship-aware-recommendations.html">Relationship-Aware Recommendations</a>
+<a href="modes.html">Basic and Advanced Modes</a>
+<a href="import-xml.html">Import and XML Safety</a>
+<a href="localization-dependencies.html">Localization and Dependencies</a>
+<a href="release-export.html">Release and Export</a>
+<a href="canonical-tree-catalog-integration.html">Canonical Tree Catalog Integration</a>
+<a href="multi-hero-projects-export.html">Multi-Hero Projects and Export</a>
+    </section>
+
+    <section>
+      <h2>Support</h2>
+      <a href="keyboard-accessibility.html">Keyboard and Accessibility</a>
+<a href="troubleshooting.html">Troubleshooting</a>
+<a href="recovery.html">Reliability and Recovery</a>
+    </section>
+
+    <section>
+      <h2>Release</h2>
+      <a href="known-limitations.html">Known Limitations</a>
+<a href="privacy.html">Privacy and Local Processing</a>
+<a href="feedback.html">Beta Feedback</a>
+<a href="release-notes.html">Desktop Release Notes</a>
+<a href="web-release-notes.html">Web Release Notes</a>
+<a href="release-notes-4-0f.html">4.0F Release Notes</a>
+<a href="release-notes-4-0g.html">4.0G Release Notes</a>
+<a href="release-notes-4-0h.html">4.0H Release Notes</a>
+<a href="release-notes-4-0i.html">4.0I Release Notes</a>
+<a href="release-notes-4-0j.html">4.0J Release Notes</a>
+<a href="release-notes-4-0k.html">4.0K Release Notes</a>
+<a href="release-notes-4-0l.html">4.0L Release Notes</a>
+<a href="release-notes-4-0m.html">4.0M Release Notes</a>
+<a href="release-notes-4-0n.html">4.0N Release Notes</a>
+<a href="release-notes-4-1a.html">4.1A Release Notes</a>
+<a href="release-notes-4-1b.html">4.1B Release Notes</a>
+<a href="release-notes-4-1c.html">4.1C Release Notes</a>
+<a href="release-notes-4-1d.html">4.1D Release Notes</a>
+<a href="release-notes-4-1e.html">4.1E Release Notes</a>
+<a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
+<a href="release-notes-4-3.html">4.3 Release Notes and Mod Integration</a>
+<a href="release-notes-4-6.html" aria-current="page" class="is-active">4.6 Compatibility and Reviewed Deployment</a>
+<a href="release-notes-4-5.html">4.5 Advanced Authoring and Release Automation</a>
+<a href="release-notes-4-4.html">4.4 Intelligent Hero Authoring</a>
+<a href="release-notes-4-2.html">4.2 Release Notes</a>
+<a href="release-notes-4-1f.html">4.1F Release Notes</a>
+    </section>
+
+    <section>
+      <h2>Maintainer</h2>
+      <a href="native-runtime-4-2gh.html">4.2G-H Native Runtime Candidate</a>
+<a href="github-release.html">GitHub Release Procedure</a>
+<a href="web-deployment.html">Deploy with GitHub Pages</a>
+    </section></nav>
+    <main id="content" tabindex="-1"><article><h1 id="milestone-4-6-compatibility-progression-reviewed-deployment">Milestone 4.6 — Compatibility, Progression &amp; Reviewed Deployment</h1>
+<p><strong>Candidate identity:</strong> 0.4.6-beta.1 · Project Schema 8 · Tauri 2. The verified previous public release is 0.4.5-beta.1. The new source candidate requires full regression, Apple Silicon build and focused acceptance before publication. No public native signing or notarization, real-game compatibility, or live Community write is authorized.</p>
+<h2 id="compatibility-review">Compatibility review</h2>
+<p>Open Release Preflight, then Compatibility and Progression Review beneath Installed Mod Comparison. Choose the intended heroes for the package and run the review. A mod inventory is optional. The review uses existing package projection, release checks and cached locally authorized skill catalog. It distinguishes exact observed role eligibility, incomplete/ambiguous catalog data, observed innate pairs and authored graph reachability. Authored tiers are compared with observed stage ordinals only for explicitly native named trees. This does not recover native prerequisites or verify gameplay.</p>
+<p>The comparison continues to inspect selected XML read-only. Direct hero skill, tree, class and affinity references are checked, and repeated definition identities are reported as advisory findings; exact indexed catalog identifiers can explain some references without pretending their complete XML was scanned. Existing dependency, localization and export validation is retained. Review warnings and possible overrides; never interpret absence of findings as proof of compatibility. No auto-repair or installation.</p>
+<h2 id="portable-compatibility-summary">Portable compatibility summary</h2>
+<p>A deliberate JSON export uses the bounded format <strong>es2-studio-compatibility-summary</strong>, formatVersion 1, producer ES2 Hero Studio, projectSchema 8. It identifies the selected package and heroes, role/innate coverage, dependency declarations, validation findings and whether evidence was connected or partial. It has explicit false flags for verified gameplay, load order and live-install authorization. It does not export raw installed XML, artwork or full descriptions; review diagnostic text and identifiers before sharing.</p>
+<p>Preview a summary with the local file picker. The preview checks version, supported structure and size (2 MiB) and does not apply project data. It is untrusted diagnostic evidence, not a trusted installation manifest or project file. Other ES2 studios can adopt this explicit contract in a later, separately verified update; there is no shared storage or claimed bidirectional integration.</p>
+<h2 id="safe-release-automation">Safe release automation</h2>
+<p>The deployment helper retains exact archive/blob reconciliation, isolated Git index, preserved hosting controls and one local-only commit. Exact regular untracked/ignored .DS_Store files are identified at read-only preflight and quarantined only in approved apply. Original paths, SHA-256 and recovery records are saved in a unique folder outside all repositories and game/release roots. Unknown files, tracked metadata, symlinks, hard links, numbered duplicates, case/NFC collisions and late changes stop the release. Cross-device rename refusal preserves data; review the manifest on any partial move. Never push after a failed check.</p>
+<p>The personal DMG command now supports the existing flat iCloud Drive → ES2 Releases → Hero Studio folder. The previous version is preserved. The helper verifies the mounted image, version, architecture and checksum, then stages a verified copy and receipts under Downloads; only the versioned DMG enters iCloud Drive. Existing same-version names are refused. Public native packaging remains held.</p>
+<h2 id="release-sequence">Release sequence</h2>
+<p>Run full cumulative regression and browser release assembly, Rust tests and actual Apple Silicon build. Run npm run test:4.6:ui -- release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1/Site for the actual packaged browser review, summary download/preview and six existing template capture controls (cancel, save and persistence). Use the tagged source and certified prior public ZIP. Use GitHub Desktop for commit, merge, push and tag creation; never use Terminal to create tags or authenticate to GitHub. Source commit Summary: Complete Milestone 4.6 compatibility review and guarded deployment.</p>
+<p>Review actual acceptance results before source publication and the separate local-only public deployment apply. Then push the already verified public commit with GitHub Desktop, and verify hosted bytes against the authoritative ZIP. See <a href="web-deployment.html">web deployment</a>.</p>
+<h2 id="limits">Limits</h2>
+<p>No new dependency versions or project schema migration, no model download, remote inference, automatic repair, base-game/Workshop/save writes or gameplay guarantees. Live Community deployment remains held. Structured descriptor values and native prerequisite behavior are not inferred from descriptions or missing metadata. Real game data, native save dialog and browser download need targeted acceptance.</p></article><footer>ES2 Hero Studio 0.4.6-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+  </div>
+</body>
+</html>
