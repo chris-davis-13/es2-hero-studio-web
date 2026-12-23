@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.6-beta.1 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.7-beta.1 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -78,6 +78,7 @@
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
 <a href="release-notes-4-3.html">4.3 Release Notes and Mod Integration</a>
 <a href="release-notes-4-6.html">4.6 Compatibility and Reviewed Deployment</a>
+<a href="release-notes-4-7.html">4.7 Performance, Recovery and Production Readiness</a>
 <a href="release-notes-4-5.html">4.5 Advanced Authoring and Release Automation</a>
 <a href="release-notes-4-4.html">4.4 Intelligent Hero Authoring</a>
 <a href="release-notes-4-2.html">4.2 Release Notes</a>
@@ -90,44 +91,44 @@
 <a href="github-release.html">GitHub Release Procedure</a>
 <a href="web-deployment.html" aria-current="page" class="is-active">Deploy with GitHub Pages</a>
     </section></nav>
-    <main id="content" tabindex="-1"><article><h1 id="deploy-the-es2-hero-studio-0-4-6-beta-1-web-beta-with-github-pages">Deploy the ES2 Hero Studio 0.4.6-beta.1 web beta with GitHub Pages</h1>
+    <main id="content" tabindex="-1"><article><h1 id="deploy-the-es2-hero-studio-0-4-7-beta-1-web-beta-with-github-pages">Deploy the ES2 Hero Studio 0.4.7-beta.1 web beta with GitHub Pages</h1>
 <p>ES2 Hero Studio deliberately uses two repositories:</p>
 <ul>
 <li><code>es2-hero-studio</code> — private source/development repository.</li>
 <li><code>chris-davis-13/es2-hero-studio-web</code> — generated static website only.</li>
 </ul>
-<p>Keep <code>es2-hero-studio</code> private. Do not enable GitHub Pages on source. The previous public version is 0.4.5-beta.1. This candidate requires local acceptance and explicit approval before hosted publication.</p>
+<p>Keep <code>es2-hero-studio</code> private. Do not enable GitHub Pages on source. The previous public version is 0.4.6-beta.1. This candidate requires local acceptance and explicit approval before hosted publication.</p>
 <h2 id="build-and-accept">Build and accept</h2>
 <p>In the source checkout run <code>npm run release:web-beta</code>. It runs full regression (including rebuilding the help site), web build, strict assembly and verification. The output is:</p>
-<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1.zip
-release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1/Site/</code></pre>
+<pre><code class="language-text">release/web-beta/ES2-Hero-Studio-Web-0.4.7-beta.1.zip
+release/web-beta/ES2-Hero-Studio-Web-0.4.7-beta.1/Site/</code></pre>
 <p>Preview with <code>npm run preview:web-beta</code> and complete browser/native acceptance before approval. Do not publish from the unpacked folder; the archive is authoritative. Preserve the previous certified ZIP too. After acceptance use GitHub Desktop to commit the source on the approved branch, merge to main and create/push the release tag there. Never create tags in Terminal (including scripts or npm version). Create and push the tag in GitHub Desktop History after merging main; independently verify the online tag target. Do not use Terminal for authenticated Git operations.</p>
 <h2 id="read-only-deployment-preflight">Read-only deployment preflight</h2>
 <p>In GitHub Desktop select the <strong>public</strong> checkout on main and confirm it is synchronized with origin. No unexpected local changes. In Terminal from source:</p>
 <pre><code class="language-bash">cd &quot;$HOME/Documents/GitHub/hero-studio-pro&quot;
 python3 -B scripts/deploy-web-4.5.py \
   --public-repo &quot;$HOME/Documents/GitHub/es2-hero-studio-web&quot; \
-  --previous-archive &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.5-beta.1.zip&quot; \
-  --archive &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1.zip&quot; \
-  --baseline 13eeffc7d6f584a12227dd3f3ec3fb3d7cac1619 \
-  --previous-version 0.4.5-beta.1 --previous-milestone 4.5 \
-  --version 0.4.6-beta.1 --milestone 4.6</code></pre>
+  --previous-archive &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1.zip&quot; \
+  --archive &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.7-beta.1.zip&quot; \
+  --baseline 8f9bee6d0efad37709e434aa6077e0152c2016c4 \
+  --previous-version 0.4.6-beta.1 --previous-milestone 4.6 \
+  --version 0.4.7-beta.1 --milestone 4.7</code></pre>
 <p>Expected: PASS read-only preflight. Exact untracked or ignored regular .DS_Store files are planned for quarantine without writing in preflight. On approved apply, they are moved to a unique Downloads quarantine with original paths, hashes and recovery manifest. Tracked metadata, symbolic links, numbered duplicates (including extensionless), AppleDouble and all unknown paths stop release. Recreated metadata stops before commit or requires post-commit review; never push after an error. If origin/main differs, reconcile in Desktop and reverify the prior release against the real baseline; do not simply change the baseline to bypass the check.</p>
 <h2 id="create-one-verified-local-website-commit">Create one verified local website commit</h2>
 <p>Only following explicit publication approval, repeat the exact command adding <code>--apply</code> to its final line. The helper constructs the new tree from certified ZIP bytes in a separate Git index, independently verifies it, creates one commit and fast-forwards public main. It does not issue GitHub credentials or push. Prior hosting control paths are retained and only previously certified obsolete site files are removed. The helper prints the commit SHA and summary:</p>
-<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.6-beta.1</code></pre>
+<pre><code class="language-text">Publish ES2 Hero Studio Web 0.4.7-beta.1</code></pre>
 <p>Do <strong>not</strong> create another commit in Desktop. Use <strong>Push origin</strong> for the existing verified commit only. If a late duplicate or post-commit failure appears, do not push or commit again until reviewed.</p>
 <h2 id="verify-the-live-site">Verify the live site</h2>
-<p>Confirm the header displays 0.4.6-beta.1 and complete the focused browser checks including offline shell and local catalog persistence. Run:</p>
+<p>Confirm the header displays 0.4.7-beta.1 and complete the focused browser checks including offline shell and local catalog persistence. Run:</p>
 <pre><code class="language-bash">python3 -B scripts/verify-release-integrity-4.4.py \
-  &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.6-beta.1.zip&quot; \
-  --version 0.4.6-beta.1 --milestone 4.6 \
+  &quot;$PWD/release/web-beta/ES2-Hero-Studio-Web-0.4.7-beta.1.zip&quot; \
+  --version 0.4.7-beta.1 --milestone 4.7 \
   --public-repo &quot;$HOME/Documents/GitHub/es2-hero-studio-web&quot; \
   --commit &quot;$(git --no-pager -C &quot;$HOME/Documents/GitHub/es2-hero-studio-web&quot; rev-parse HEAD)&quot; \
   --host https://chris-davis-13.github.io/es2-hero-studio-web/</code></pre>
-<p>The host comparison excludes hosting control files not served over HTTPS. No source files, local hero projects, installed game XML, credentials, private history or outer release documentation may enter the public repository.</p>
+<p>If the first hosted check reports a mismatch immediately after deployment, verify the exact remote commit and successful Pages run, wait briefly, then rerun the same strict comparison. Do not clear browser project data, rebuild, recommit, or weaken the byte comparison. The host comparison excludes hosting control files not served over HTTPS. No source files, local hero projects, installed game XML, credentials, private history or outer release documentation may enter the public repository.</p>
 <h2 id="personal-mac-installer">Personal Mac installer</h2>
-<p>After the source tag is local, clean and approved, run <code>npm run package:personal:arm64</code> for the existing flat iCloud Drive → ES2 Releases → Hero Studio folder, or supply --archive-dir with the existing absolute folder path. Prior DMGs and Finder metadata remain untouched; verified staging and checksums go to a unique Downloads folder. Do not put active repositories in an archive. If packaging fails, preserve the output, report the error and do not overwrite a previous release. The checksum and app identity/architecture are verified; manually launch on each Mac and check the displayed version. Public native signing and notarization remain deferred.</p></article><footer>ES2 Hero Studio 0.4.6-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+<p>After the source tag is local, clean and approved, run <code>npm run package:personal:arm64</code> for the existing flat iCloud Drive → ES2 Releases → Hero Studio folder, or supply --archive-dir with the existing absolute folder path. Prior DMGs and Finder metadata remain untouched; verified staging and checksums go to a unique Downloads folder. Do not put active repositories in an archive. If packaging fails, preserve the output, report the error and do not overwrite a previous release. The checksum and app identity/architecture are verified; manually launch on each Mac and check the displayed version. Public native signing and notarization remain deferred.</p></article><footer>ES2 Hero Studio 0.4.7-beta.1 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

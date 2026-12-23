@@ -11,7 +11,7 @@
 <body>
   <a class="skip-link" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.6-beta.1 public beta documentation</small></span></a>
+    <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" /><span><strong>ES2 Hero Studio</strong><small>0.4.7-beta.1 public beta documentation</small></span></a>
   </header>
   <div class="layout">
     <nav class="sidebar" aria-label="Documentation">
@@ -78,6 +78,7 @@
 <a href="schema8-release-readiness.html">Schema-8 Release Readiness</a>
 <a href="release-notes-4-3.html">4.3 Release Notes and Mod Integration</a>
 <a href="release-notes-4-6.html">4.6 Compatibility and Reviewed Deployment</a>
+<a href="release-notes-4-7.html">4.7 Performance, Recovery and Production Readiness</a>
 <a href="release-notes-4-5.html" aria-current="page" class="is-active">4.5 Advanced Authoring and Release Automation</a>
 <a href="release-notes-4-4.html">4.4 Intelligent Hero Authoring</a>
 <a href="release-notes-4-2.html">4.2 Release Notes</a>
@@ -106,7 +107,7 @@
 <p>Deployment uses the previous certified ZIP, new certified ZIP, and exact approved public HEAD. A read-only check verifies the old site and all actual working files, including ignored/untracked files, against the old commit. No Finder merging or copying from a long-lived unpacked directory. With explicit --apply the tool writes an isolated Git index from the new archive&#039;s allowlist and preserves existing hosting controls. It checks the resulting Git tree and commit, verifies the old checkout again, and fast-forwards local main once. It does not create a second commit, push, access GitHub credentials, modify the source repository, or publish. If a numbered copy appears late, the candidate tree still cannot include it; unexpected working paths halt for review. See <a href="web-deployment.html">deployment procedure</a>.</p>
 <p>Personal Apple Silicon installers use the tagged release and locked dependencies. The personal packaging command verifies the DMG image, checks the mounted executable against its generated app bundle and checks architecture, copies the image into an empty versioned release folder outside Git/game data, and writes an SHA-256 receipt and notes. Confirm the version in the installed app on each Mac. This is not authorization for public Developer ID distribution, notarization, Windows packaging, or writing into installed ES2 Community data.</p>
 <h2 id="acceptance-before-deployment">Acceptance before deployment</h2>
-<p>Run the full regression and <code>npm run release:web-beta</code> in the certified source checkout. Browser: launch the candidate preview; test wizard-to-review, focus and template controls, a beneficial vs conflicting description explanation, selected-only application and Undo, and save/reopen/persistence. Native: test launch and same shared authoring path, installed-game discovery, save/reopen and existing project integrity. Compare the actual browser ZIP and hosted files using the existing strict verifier. Review candidate results before tagging or pushing anything. Personal installer creation follows the accepted source tag. User confirmation of actual gameplay remains a future milestone.</p></article><footer>ES2 Hero Studio 0.4.6-beta.1 · Desktop and web beta · Project schema 8</footer></main>
+<p>Run the full regression and <code>npm run release:web-beta</code> in the certified source checkout. Browser: launch the candidate preview; test wizard-to-review, focus and template controls, a beneficial vs conflicting description explanation, selected-only application and Undo, and save/reopen/persistence. Native: test launch and same shared authoring path, installed-game discovery, save/reopen and existing project integrity. Compare the actual browser ZIP and hosted files using the existing strict verifier. Review candidate results before tagging or pushing anything. Personal installer creation follows the accepted source tag. User confirmation of actual gameplay remains a future milestone.</p></article><footer>ES2 Hero Studio 0.4.7-beta.1 · Desktop and web beta · Project schema 8</footer></main>
   </div>
 </body>
 </html>

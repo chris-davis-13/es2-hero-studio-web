@@ -1,7 +1,7 @@
 {
   "format": "es2-hero-studio-help-site",
   "version": 1,
-  "applicationVersion": "0.4.6-beta.1",
+  "applicationVersion": "0.4.7-beta.1",
   "documents": [
     {
       "slug": "index",
@@ -301,6 +301,12 @@
       "slug": "release-notes-4-6",
       "title": "4.6 Compatibility and Reviewed Deployment",
       "source": "docs/4.6-Release-Notes.md",
+      "group": "Release"
+    },
+    {
+      "slug": "release-notes-4-7",
+      "title": "4.7 Performance, Recovery and Production Readiness",
+      "source": "docs/4.7-Release-Notes.md",
       "group": "Release"
     },
     {

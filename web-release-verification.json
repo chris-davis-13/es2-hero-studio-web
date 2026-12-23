@@ -1,11 +1,11 @@
 {
   "format": "hero-studio-web-release-verification",
   "formatVersion": 1,
-  "generatedAt": "2026-12-22T16:02:37.810Z",
+  "generatedAt": "2026-12-23T02:14:41.243Z",
   "status": "pass",
-  "version": "0.4.6-beta.1",
-  "milestone": "4.6",
-  "files": 197,
+  "version": "0.4.7-beta.1",
+  "milestone": "4.7",
+  "files": 215,
   "offlineShell": true,
   "installable": true,
   "localProjectProcessing": true
